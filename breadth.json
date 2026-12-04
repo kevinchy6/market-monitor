@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:45:30Z",
+ "updated": "2026-12-04T07:36:09Z",
  "as_of": "2026-12-03",
  "session_state": "eod",
  "universe": {
@@ -10,8 +10,8 @@
  },
  "stocks_counted": 2866,
  "advancers": 1436,
- "decliners": 1390,
- "unchanged": 40,
+ "decliners": 1389,
+ "unchanged": 41,
  "adv_pct": 50.1,
  "dec_pct": 48.5,
  "above_20d_pct": 57.0,
@@ -21,7 +21,7 @@
  "pairs": {
   "adv_dec": {
    "up": 1436,
-   "down": 1390,
+   "down": 1389,
    "pct": 50.8
   },
   "nh_nl": {
@@ -36,8 +36,8 @@
   },
   "volume": {
    "up": 506,
-   "down": 553,
-   "pct": 47.8
+   "down": 554,
+   "pct": 47.7
   },
   "pct4": {
    "up": 210,

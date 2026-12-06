@@ -137,6 +137,22 @@ jobs:
         with:
           path: _site
 
+      # deploy-pages intermittently fails with "Fetching artifact metadata
+      # failed" / "No artifacts named github-pages" although the upload
+      # succeeded (1 run in ~10). When it does, the site keeps serving the
+      # previous snapshot until the next successful run, which can be hours.
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Retry deploy to GitHub Pages
+        if: steps.deployment.outcome == 'failure'
+        id: deployment_retry
+        uses: actions/deploy-pages@v4
+
+      - name: Fail if both deploy attempts failed
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
+        run: |
+          echo "::error::Pages deploy failed twice"
+          exit 1

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:40:45Z",
+ "updated": "2026-12-17T17:55:29Z",
  "as_of": "2026-12-17",
  "session_state": "intraday",
  "universe": {
@@ -9,40 +9,40 @@
   "price_min": 3.0
  },
  "stocks_counted": 2805,
- "advancers": 2344,
- "decliners": 454,
- "unchanged": 7,
- "adv_pct": 83.6,
- "dec_pct": 16.2,
- "above_20d_pct": 37.9,
- "above_50d_pct": 34.2,
+ "advancers": 2361,
+ "decliners": 434,
+ "unchanged": 10,
+ "adv_pct": 84.2,
+ "dec_pct": 15.5,
+ "above_20d_pct": 38.2,
+ "above_50d_pct": 34.0,
  "label": "STRONG BREADTH",
  "label_class": "strong",
  "pairs": {
   "adv_dec": {
-   "up": 2344,
-   "down": 454,
-   "pct": 83.8
+   "up": 2361,
+   "down": 434,
+   "pct": 84.5
   },
   "nh_nl": {
-   "up": 37,
+   "up": 39,
    "down": 52,
-   "pct": 41.6
+   "pct": 42.9
   },
   "open": {
-   "up": 2280,
-   "down": 512,
-   "pct": 81.7
+   "up": 2300,
+   "down": 485,
+   "pct": 82.6
   },
   "volume": {
-   "up": 52,
-   "down": 16,
-   "pct": 76.5
+   "up": 57,
+   "down": 17,
+   "pct": 77.0
   },
   "pct4": {
-   "up": 514,
+   "up": 543,
    "down": 24,
-   "pct": 95.5
+   "pct": 95.8
   }
  },
  "nhnl_line": [
@@ -1542,10 +1542,10 @@
   ],
   [
    "2026-12-17",
-   37,
+   39,
    52,
-   17520
+   17522
   ]
  ],
- "nhnl_value": 17520
+ "nhnl_value": 17522
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:01:00Z",
+ "updated": "2026-12-18T01:25:13Z",
  "as_of": "2026-12-17",
  "session_state": "eod",
  "universe": {
@@ -9,20 +9,20 @@
   "price_min": 3.0
  },
  "stocks_counted": 2805,
- "advancers": 2302,
- "decliners": 481,
- "unchanged": 22,
- "adv_pct": 82.1,
- "dec_pct": 17.1,
+ "advancers": 2309,
+ "decliners": 493,
+ "unchanged": 3,
+ "adv_pct": 82.3,
+ "dec_pct": 17.6,
  "above_20d_pct": 39.0,
  "above_50d_pct": 34.9,
  "label": "STRONG BREADTH",
  "label_class": "strong",
  "pairs": {
   "adv_dec": {
-   "up": 2302,
-   "down": 481,
-   "pct": 82.7
+   "up": 2309,
+   "down": 493,
+   "pct": 82.4
   },
   "nh_nl": {
    "up": 48,
@@ -30,17 +30,17 @@
    "pct": 45.3
   },
   "open": {
-   "up": 2244,
-   "down": 539,
-   "pct": 80.6
+   "up": 2243,
+   "down": 555,
+   "pct": 80.2
   },
   "volume": {
-   "up": 1114,
-   "down": 254,
-   "pct": 81.4
+   "up": 1128,
+   "down": 260,
+   "pct": 81.3
   },
   "pct4": {
-   "up": 618,
+   "up": 619,
    "down": 31,
    "pct": 95.2
   }

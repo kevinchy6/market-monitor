@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-22T20:06:50Z",
+ "updated": "2026-12-22T20:38:48Z",
  "as_of": "2026-12-22",
  "session_state": "intraday",
  "universe": {
   "name": "Common stock + ADR liquid pool",
-  "size": 2804,
+  "size": 2805,
   "mcap_min": 500000000,
   "price_min": 3.0
  },
- "stocks_counted": 2804,
- "advancers": 1216,
- "decliners": 1563,
- "unchanged": 25,
- "adv_pct": 43.4,
- "dec_pct": 55.7,
- "above_20d_pct": 43.4,
- "above_50d_pct": 39.1,
+ "stocks_counted": 2805,
+ "advancers": 1292,
+ "decliners": 1495,
+ "unchanged": 18,
+ "adv_pct": 46.1,
+ "dec_pct": 53.3,
+ "above_20d_pct": 43.7,
+ "above_50d_pct": 39.4,
  "label": "NEUTRAL",
  "label_class": "neutral",
  "pairs": {
   "adv_dec": {
-   "up": 1216,
-   "down": 1563,
-   "pct": 43.8
+   "up": 1292,
+   "down": 1495,
+   "pct": 46.4
   },
   "nh_nl": {
    "up": 39,
@@ -30,19 +30,19 @@
    "pct": 53.4
   },
   "open": {
-   "up": 1191,
-   "down": 1593,
-   "pct": 42.8
-  },
-  "volume": {
-   "up": 38,
-   "down": 45,
+   "up": 1276,
+   "down": 1509,
    "pct": 45.8
   },
+  "volume": {
+   "up": 57,
+   "down": 62,
+   "pct": 47.9
+  },
   "pct4": {
-   "up": 42,
-   "down": 211,
-   "pct": 16.6
+   "up": 52,
+   "down": 231,
+   "pct": 18.4
   }
  },
  "nhnl_line": [

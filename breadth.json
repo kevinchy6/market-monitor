@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:42:35Z",
+ "updated": "2026-12-29T07:52:15Z",
  "as_of": "2026-12-28",
  "session_state": "eod",
  "universe": {
@@ -36,8 +36,8 @@
   },
   "volume": {
    "up": 110,
-   "down": 149,
-   "pct": 42.5
+   "down": 150,
+   "pct": 42.3
   },
   "pct4": {
    "up": 21,
